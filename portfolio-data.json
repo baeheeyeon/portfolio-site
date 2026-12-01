@@ -1,0 +1,195 @@
+{
+ "v": 1,
+ "template": "noir",
+ "info": {
+  "nameKo": "배희연",
+  "nameEn": "Bae, Hee-Yeon",
+  "email": "hieyean@naver.com",
+  "insta": "@zero8.q8",
+  "school": "호서대학교 실내디자인학과",
+  "titleKo": "ORIGIN_01",
+  "titleEn": "ORIGIN_01 :",
+  "subtitle": "세포의 배양에서 새로운 식문화로 확장되는 연구 플랫폼",
+  "concept": "'ORIGIN'은 식량 생산의 기원을, '01'은 그 시작이 되는 세포를 상징한다.",
+  "keywords": [
+   "Rebirth",
+   "Connection",
+   "Expansion"
+  ],
+  "desc": "동물의 사육과 도축을 중심으로 이루어지던 육류 생산을 세포의 배양과 성장에서 다시 바라보며, 식량의 새로운 기원을 탐구한다. 세포에서 시작된 변화는 연구를 넘어 우리의 식탁과 일상으로 이어진다. 연구 과정이 관찰과 경험으로 공유되고, 그 성과가 조리와 시식을 통해 새로운 식문화로 확장되는 공간을 구상한다. 이를 통해 연구와 감각적 경험, 사회적 교류를 연결하며 미래 식량의 가능성을 탐구하는 배양육 연구 플랫폼을 제안한다.",
+  "loc": "서울 강서구 마곡동 745-3",
+  "program": "연구소",
+  "area": "",
+  "year": "2026",
+  "positioning": "한 번의 큰 도약보다, 매일의 작은 진전을 쌓아가는 디자이너입니다.",
+  "about": "한 번의 큰 도약보다, 매일의 작은 진전을 쌓아가는 디자이너입니다.",
+  "youtube": "https://youtu.be/13FGFdTj5LI",
+  "github": "",
+  "repoMode": "user",
+  "repo": "portfolio"
+ },
+ "brand": {
+  "c1": "#1B1F3B",
+  "c2": "#D8DCE8",
+  "c3": "#8088A8",
+  "font": "classic",
+  "bg": "default"
+ },
+ "motion": {
+  "intro": "none",
+  "reveal": "up",
+  "image": "zoom",
+  "progress": true,
+  "marquee": true,
+  "cursor": false
+ },
+ "sections": {
+  "concept": true,
+  "video": true,
+  "gallery": true,
+  "process": true,
+  "drawing": true,
+  "panel": true,
+  "about": true
+ },
+ "images": [
+  {
+   "out": "01-hero.jpg",
+   "name": "배희연.jpg",
+   "cat": "hero",
+   "caption": "썸네일",
+   "w": 600,
+   "h": 424
+  },
+  {
+   "out": "02-render.jpg",
+   "name": "01.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 1280,
+   "h": 579
+  },
+  {
+   "out": "03-render.jpg",
+   "name": "06.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "04-render.jpg",
+   "name": "07.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "05-render.jpg",
+   "name": "08.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "06-render.jpg",
+   "name": "09.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "07-render.jpg",
+   "name": "10.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "08-process.jpg",
+   "name": "1보정본.png",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "09-process.jpg",
+   "name": "2보정본.png",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "10-process.jpg",
+   "name": "3보정본.png",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "11-process.jpg",
+   "name": "실내모형2-1 보정본.png",
+   "cat": "process",
+   "caption": "",
+   "w": 2400,
+   "h": 1800
+  },
+  {
+   "out": "12-process.jpg",
+   "name": "실내모형2-2 보정본.png",
+   "cat": "process",
+   "caption": "",
+   "w": 1906,
+   "h": 1430
+  },
+  {
+   "out": "13-diagram.jpg",
+   "name": "02.jpg",
+   "cat": "diagram",
+   "caption": "",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "14-diagram.jpg",
+   "name": "03.jpg",
+   "cat": "diagram",
+   "caption": "",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "15-diagram.jpg",
+   "name": "04.jpg",
+   "cat": "diagram",
+   "caption": "",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "16-drawing.jpg",
+   "name": "05.jpg",
+   "cat": "drawing",
+   "caption": "",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "17-panel.jpg",
+   "name": "kosda.png",
+   "cat": "panel",
+   "caption": "",
+   "w": 1200,
+   "h": 2400
+  }
+ ],
+ "videos": [],
+ "savedAt": "2026-12-01T09:22:19.273Z"
+}
